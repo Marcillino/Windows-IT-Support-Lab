@@ -23,7 +23,7 @@ This project simulates real-world IT support responsibilities through hands-on W
 - [x] Windows User Account Management
 - [x] Hardware Troubleshooting
 - [x] System Event Log Analysis
-- [ ] System File Integrity
+- [x] System File Integrity
 
 ## Author
 Marcillino Awadalla
