@@ -53,3 +53,13 @@ No connectivity issues were detected during testing.
 - DNS diagnostics
 - Packet loss and latency analysis
 - Technical documentation
+
+
+## Screenshots
+
+### Network Configuration
+![Network Configuration](network-configuration.png)
+
+### Connectivity and DNS Testing
+![Connectivity and DNS Testing](connectivity-and-dns.png)
+
