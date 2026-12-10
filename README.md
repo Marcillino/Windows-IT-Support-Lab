@@ -1,2 +1,31 @@
-# Windows-IT-Support-Lab
-Hands-on Windows IT support lab demonstrating network diagnostics, user account management, system troubleshooting, and technical documentation.
+# Windows IT Support Lab
+## Project Overview
+This project simulates real-world IT support responsibilities through hands-on Windows administration, network diagnostics, and system troubleshooting.
+
+## Objectives
+- Diagnose network connectivity issues.
+- Manage Windows user accounts.
+- Troubleshoot hardware and software.
+- Analyze Windows system event logs.
+- Verify system file integrity.
+- Document technical procedures and findings.
+
+## Tools & Technologies
+- Microsoft Windows
+- Command Prompt (CMD)
+- Windows Networking Tools
+- Device Manager
+- Event Viewer
+- GitHub
+
+## Project Progress
+- [x] Network Connectivity Diagnostics
+- [ ] Windows User Account Management
+- [ ] Hardware Troubleshooting
+- [ ] System Event Log Analysis
+- [ ] System File Integrity
+
+## Author
+Marcillino Awadalla
+
+B.A. in Computer Science — Rutgers University
