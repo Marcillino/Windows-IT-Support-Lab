@@ -21,7 +21,7 @@ This project simulates real-world IT support responsibilities through hands-on W
 ## Project Progress
 - [x] Network Connectivity Diagnostics
 - [x] Windows User Account Management
-- [ ] Hardware Troubleshooting
+- [x] Hardware Troubleshooting
 - [ ] System Event Log Analysis
 - [ ] System File Integrity
 
